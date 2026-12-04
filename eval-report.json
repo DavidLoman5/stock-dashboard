@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27",
+  "generated": "2026-12-04",
   "closedN": 153,
   "overall": {
     "n": 153,
@@ -357,7 +357,7 @@
       }
     },
     "v3": {
-      "n": 1243,
+      "n": 1268,
       "windows": {
         "fwd5": {
           "levels": {
@@ -370,28 +370,28 @@
               "avgAlphaIdx": -0.42
             },
             "addwatch": {
-              "n": 162,
-              "avgRet": -0.57,
-              "avgAlpha": 1.2,
-              "winRate": 59.0,
-              "nIdx": 162,
-              "avgAlphaIdx": 0.82
+              "n": 166,
+              "avgRet": -0.35,
+              "avgAlpha": 1.18,
+              "winRate": 60.0,
+              "nIdx": 166,
+              "avgAlphaIdx": 0.87
             },
             "hold": {
-              "n": 135,
-              "avgRet": -1.8,
+              "n": 139,
+              "avgRet": -1.52,
               "avgAlpha": -0.35,
               "winRate": 44.0,
-              "nIdx": 135,
-              "avgAlphaIdx": -0.69
+              "nIdx": 139,
+              "avgAlphaIdx": -0.62
             },
             "cutwatch": {
-              "n": 110,
-              "avgRet": -3.35,
-              "avgAlpha": -0.23,
-              "winRate": 40.0,
-              "nIdx": 110,
-              "avgAlphaIdx": -0.57
+              "n": 117,
+              "avgRet": -2.73,
+              "avgAlpha": -0.32,
+              "winRate": 39.0,
+              "nIdx": 117,
+              "avgAlphaIdx": -0.55
             },
             "cut": {
               "n": 54,
@@ -402,19 +402,19 @@
               "avgAlphaIdx": -1.06
             },
             "exit": {
-              "n": 257,
-              "avgRet": -3.79,
-              "avgAlpha": -0.3,
+              "n": 267,
+              "avgRet": -3.26,
+              "avgAlpha": -0.24,
               "winRate": 44.0,
-              "nIdx": 257,
-              "avgAlphaIdx": -0.76
+              "nIdx": 267,
+              "avgAlphaIdx": -0.62
             }
           },
           "pairs": 15,
-          "inversions": 4,
-          "monotonicity": 73.0,
+          "inversions": 5,
+          "monotonicity": 67.0,
           "baseline": "cross-section",
-          "nIdx": 1088
+          "nIdx": 1113
         },
         "fwd10": {
           "levels": {
@@ -443,35 +443,35 @@
               "avgAlphaIdx": -1.8
             },
             "cutwatch": {
-              "n": 87,
-              "avgRet": -4.92,
-              "avgAlpha": -0.89,
+              "n": 91,
+              "avgRet": -4.44,
+              "avgAlpha": -1.04,
               "winRate": 43.0,
-              "nIdx": 87,
-              "avgAlphaIdx": -1.55
+              "nIdx": 91,
+              "avgAlphaIdx": -1.54
             },
             "cut": {
-              "n": 40,
-              "avgRet": -2.87,
-              "avgAlpha": 2.07,
-              "winRate": 68.0,
-              "nIdx": 40,
-              "avgAlphaIdx": 1.45
+              "n": 42,
+              "avgRet": -2.58,
+              "avgAlpha": 1.98,
+              "winRate": 67.0,
+              "nIdx": 42,
+              "avgAlphaIdx": 1.44
             },
             "exit": {
-              "n": 197,
-              "avgRet": -6.68,
-              "avgAlpha": -0.75,
-              "winRate": 47.0,
-              "nIdx": 197,
-              "avgAlphaIdx": -1.5
+              "n": 216,
+              "avgRet": -5.28,
+              "avgAlpha": -0.6,
+              "winRate": 48.0,
+              "nIdx": 216,
+              "avgAlphaIdx": -1.09
             }
           },
           "pairs": 15,
-          "inversions": 8,
-          "monotonicity": 47.0,
+          "inversions": 7,
+          "monotonicity": 53.0,
           "baseline": "cross-section",
-          "nIdx": 939
+          "nIdx": 964
         },
         "fwd20": {
           "levels": {
@@ -492,43 +492,43 @@
               "avgAlphaIdx": 0.88
             },
             "hold": {
-              "n": 97,
-              "avgRet": -7.02,
-              "avgAlpha": -2.75,
+              "n": 98,
+              "avgRet": -7.22,
+              "avgAlpha": -2.77,
               "winRate": 38.0,
-              "nIdx": 97,
-              "avgAlphaIdx": -5.09
+              "nIdx": 98,
+              "avgAlphaIdx": -5.16
             },
             "cutwatch": {
-              "n": 57,
-              "avgRet": -5.41,
-              "avgAlpha": -0.36,
-              "winRate": 49.0,
-              "nIdx": 57,
-              "avgAlphaIdx": -2.59
+              "n": 61,
+              "avgRet": -6.25,
+              "avgAlpha": -0.18,
+              "winRate": 51.0,
+              "nIdx": 61,
+              "avgAlphaIdx": -2.66
             },
             "cut": {
-              "n": 23,
-              "avgRet": 6.18,
-              "avgAlpha": 6.47,
-              "winRate": 52.0,
-              "nIdx": 23,
-              "avgAlphaIdx": 4.75
+              "n": 28,
+              "avgRet": 2.51,
+              "avgAlpha": 5.42,
+              "winRate": 50.0,
+              "nIdx": 28,
+              "avgAlphaIdx": 3.36
             },
             "exit": {
-              "n": 114,
-              "avgRet": -1.31,
-              "avgAlpha": -0.39,
-              "winRate": 52.0,
-              "nIdx": 114,
-              "avgAlphaIdx": -1.95
+              "n": 129,
+              "avgRet": -2.99,
+              "avgAlpha": -0.41,
+              "winRate": 53.0,
+              "nIdx": 129,
+              "avgAlphaIdx": -2.19
             }
           },
           "pairs": 15,
           "inversions": 9,
           "monotonicity": 40.0,
           "baseline": "cross-section",
-          "nIdx": 677
+          "nIdx": 702
         }
       }
     }
