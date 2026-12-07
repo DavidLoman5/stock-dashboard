@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-04",
-  "inputTokens": 28,
-  "outputTokens": 15530,
-  "cacheReadTokens": 1248656,
-  "cacheCreationTokens": 118309,
+  "date": "2026-12-07",
+  "inputTokens": 20,
+  "outputTokens": 7044,
+  "cacheReadTokens": 620387,
+  "cacheCreationTokens": 72168,
   "runs": 1
 }
