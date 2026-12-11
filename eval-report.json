@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-11",
   "closedN": 153,
   "overall": {
     "n": 153,
@@ -357,25 +357,25 @@
       }
     },
     "v3": {
-      "n": 1268,
+      "n": 1288,
       "windows": {
         "fwd5": {
           "levels": {
             "add": {
-              "n": 370,
-              "avgRet": -1.25,
-              "avgAlpha": -0.04,
+              "n": 376,
+              "avgRet": -1.38,
+              "avgAlpha": -0.06,
               "winRate": 48.0,
-              "nIdx": 370,
-              "avgAlphaIdx": -0.42
+              "nIdx": 376,
+              "avgAlphaIdx": -0.43
             },
             "addwatch": {
-              "n": 166,
-              "avgRet": -0.35,
-              "avgAlpha": 1.18,
+              "n": 179,
+              "avgRet": -0.83,
+              "avgAlpha": 1.11,
               "winRate": 60.0,
-              "nIdx": 166,
-              "avgAlphaIdx": 0.87
+              "nIdx": 179,
+              "avgAlphaIdx": 0.84
             },
             "hold": {
               "n": 139,
@@ -386,12 +386,12 @@
               "avgAlphaIdx": -0.62
             },
             "cutwatch": {
-              "n": 117,
-              "avgRet": -2.73,
-              "avgAlpha": -0.32,
-              "winRate": 39.0,
-              "nIdx": 117,
-              "avgAlphaIdx": -0.55
+              "n": 118,
+              "avgRet": -2.7,
+              "avgAlpha": -0.28,
+              "winRate": 40.0,
+              "nIdx": 118,
+              "avgAlphaIdx": -0.49
             },
             "cut": {
               "n": 54,
@@ -414,7 +414,7 @@
           "inversions": 5,
           "monotonicity": 67.0,
           "baseline": "cross-section",
-          "nIdx": 1113
+          "nIdx": 1133
         },
         "fwd10": {
           "levels": {
@@ -427,28 +427,28 @@
               "avgAlphaIdx": -1.07
             },
             "addwatch": {
-              "n": 150,
-              "avgRet": 0.14,
-              "avgAlpha": 1.96,
-              "winRate": 62.0,
-              "nIdx": 150,
-              "avgAlphaIdx": 1.39
+              "n": 152,
+              "avgRet": 0.02,
+              "avgAlpha": 1.89,
+              "winRate": 61.0,
+              "nIdx": 152,
+              "avgAlphaIdx": 1.33
             },
             "hold": {
-              "n": 115,
-              "avgRet": -4.75,
-              "avgAlpha": -1.03,
+              "n": 118,
+              "avgRet": -4.64,
+              "avgAlpha": -1.0,
               "winRate": 43.0,
-              "nIdx": 115,
-              "avgAlphaIdx": -1.8
+              "nIdx": 118,
+              "avgAlphaIdx": -1.7
             },
             "cutwatch": {
-              "n": 91,
-              "avgRet": -4.44,
-              "avgAlpha": -1.04,
-              "winRate": 43.0,
-              "nIdx": 91,
-              "avgAlphaIdx": -1.54
+              "n": 97,
+              "avgRet": -3.96,
+              "avgAlpha": -0.99,
+              "winRate": 42.0,
+              "nIdx": 97,
+              "avgAlphaIdx": -1.32
             },
             "cut": {
               "n": 42,
@@ -459,19 +459,19 @@
               "avgAlphaIdx": 1.44
             },
             "exit": {
-              "n": 216,
-              "avgRet": -5.28,
-              "avgAlpha": -0.6,
+              "n": 225,
+              "avgRet": -4.96,
+              "avgAlpha": -0.55,
               "winRate": 48.0,
-              "nIdx": 216,
-              "avgAlphaIdx": -1.09
+              "nIdx": 225,
+              "avgAlphaIdx": -0.95
             }
           },
           "pairs": 15,
-          "inversions": 7,
-          "monotonicity": 53.0,
+          "inversions": 8,
+          "monotonicity": 47.0,
           "baseline": "cross-section",
-          "nIdx": 964
+          "nIdx": 984
         },
         "fwd20": {
           "levels": {
@@ -484,51 +484,51 @@
               "avgAlphaIdx": -2.75
             },
             "addwatch": {
-              "n": 113,
-              "avgRet": -0.08,
-              "avgAlpha": 2.75,
-              "winRate": 66.0,
-              "nIdx": 113,
-              "avgAlphaIdx": 0.88
+              "n": 115,
+              "avgRet": -0.22,
+              "avgAlpha": 2.79,
+              "winRate": 67.0,
+              "nIdx": 115,
+              "avgAlphaIdx": 0.96
             },
             "hold": {
-              "n": 98,
-              "avgRet": -7.22,
+              "n": 101,
+              "avgRet": -7.47,
               "avgAlpha": -2.77,
               "winRate": 38.0,
-              "nIdx": 98,
-              "avgAlphaIdx": -5.16
+              "nIdx": 101,
+              "avgAlphaIdx": -5.07
             },
             "cutwatch": {
-              "n": 61,
-              "avgRet": -6.25,
-              "avgAlpha": -0.18,
-              "winRate": 51.0,
-              "nIdx": 61,
-              "avgAlphaIdx": -2.66
+              "n": 65,
+              "avgRet": -6.73,
+              "avgAlpha": -0.21,
+              "winRate": 48.0,
+              "nIdx": 65,
+              "avgAlphaIdx": -2.53
             },
             "cut": {
-              "n": 28,
-              "avgRet": 2.51,
-              "avgAlpha": 5.42,
-              "winRate": 50.0,
-              "nIdx": 28,
-              "avgAlphaIdx": 3.36
+              "n": 29,
+              "avgRet": 1.93,
+              "avgAlpha": 5.24,
+              "winRate": 52.0,
+              "nIdx": 29,
+              "avgAlphaIdx": 3.26
             },
             "exit": {
-              "n": 129,
-              "avgRet": -2.99,
-              "avgAlpha": -0.41,
-              "winRate": 53.0,
-              "nIdx": 129,
-              "avgAlphaIdx": -2.19
+              "n": 139,
+              "avgRet": -4.12,
+              "avgAlpha": -0.38,
+              "winRate": 54.0,
+              "nIdx": 139,
+              "avgAlphaIdx": -2.21
             }
           },
           "pairs": 15,
           "inversions": 9,
           "monotonicity": 40.0,
           "baseline": "cross-section",
-          "nIdx": 702
+          "nIdx": 722
         }
       }
     }
